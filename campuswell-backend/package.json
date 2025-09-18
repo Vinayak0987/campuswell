@@ -1,0 +1,48 @@
+{
+  "name": "campuswell-backend",
+  "version": "1.0.0",
+  "description": "Backend API for CampusWell - Student Mental Health and Wellness Platform",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:frontend": "cd .. && npm run build",
+    "build": "npm run build:frontend",
+    "start:production": "npm run build && npm start",
+    "dev:fullstack": "npm run build:frontend && npm run dev"
+  },
+  "keywords": [
+    "mental-health",
+    "wellness",
+    "student-support",
+    "api",
+    "campus"
+  ],
+  "author": "CampusWell Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "express-rate-limit": "^6.7.0",
+    "express-validator": "^6.15.0",
+    "helmet": "^6.1.5",
+    "joi": "^17.9.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^7.3.1",
+    "morgan": "^1.10.0",
+    "node-cron": "^3.0.2",
+    "nodemailer": "^6.9.3",
+    "socket.io": "^4.8.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
